@@ -1,6 +1,6 @@
 # Hi there, my name is Christina! 
 
-I'm a third-year Computer Science student with a curiosity for technology, visual computing, and scientific research.
+I'm a third-year Applied Computer Science student with a curiosity for technology, visual computing, and scientific research.
 
 I enjoy exploring how computer science can be used to understand, create, and solve real-world problems, particularly through artificial intelligence and visual technologies.
 

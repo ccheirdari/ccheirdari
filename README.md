@@ -12,7 +12,7 @@ I enjoy exploring how computer science can be used to understand, create, and so
 
 ### 🔬 Areas of interest
 
-- Artificial Intelligence & Machine Learning
+- Artificial Intelligence & Machine Learning Concepts
 - Computer Graphics
 - Image Processing
 - Computer Vision
